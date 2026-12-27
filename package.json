@@ -1,0 +1,16 @@
+{
+  "name": "ioc-enrich",
+  "version": "0.1.0",
+  "description": "Classify/defang indicators, heuristic risk scoring, STIX 2.1 bundle export \u2014 fully offline.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Cyberjay",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node examples/demo.mjs"
+  }
+}
